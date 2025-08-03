@@ -1,0 +1,149 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  list-style: none;
+  text-decoration: none;
+  gap: 10px;
+}
+
+.body{
+    margin: 10px 20px;
+    padding: 18px;
+    width: auto;
+    
+
+}
+.header{
+
+    font-size: 34px;
+    font-weight: bolder;
+    text-align: center;
+}
+
+.img{
+
+    width: 150px;
+    height: auto;
+    display: flex;
+    overflow: hidden;
+}
+
+.h2{
+
+    font-size: 26px;
+    text-shadow: 18px;
+    color: blue;
+}
+
+.header2{
+
+    font-size: 24px;
+    font-weight: bolder;
+    padding: 7px;
+}
+
+.table{
+
+    border: 2px solid black;
+    border-collapse: collapse;
+    text-align: center;
+    margin: 10px;
+   
+}
+
+.Interest1{
+
+    padding: 7px;
+    width: auto;
+}
+.header3{
+
+    font-size: 24px;
+    font-weight: bolder;
+    padding: 7px;
+
+}
+
+.header4{
+
+    font-size: 24px;
+    font-weight: bolder;
+    padding: 7px;
+}
+
+.header5{
+
+    font-size: 24px;
+    font-weight: bolder;
+    padding: 7px;
+
+}
+
+.header6{
+
+    font-size: 24px;
+    font-weight: bolder;
+    padding: 7px;
+}
+
+.para1{
+
+    padding: 7px;
+    width: auto;
+}
+
+.para2{
+
+    padding: 7px;
+    width: auto;
+}
+
+.para3{
+
+    padding: 7px;
+    width: auto;
+}
+
+.para4{
+
+    padding: 7px;
+    width: auto;
+}
+
+.para5{
+
+    padding: 7px;
+    width: auto;
+}
+
+.para6{
+
+    padding: 7px;
+    width: auto;
+}
+
+.para7{
+
+    padding: 7px;
+    width: auto;
+}
+
+.head3{
+
+    padding: 7px;
+    width: auto;
+}
+
+.head4{
+    
+    padding: 7px;
+    width: auto;
+}
+
+.ol{
+
+    padding: 7px;
+    width: auto;
+}
+
